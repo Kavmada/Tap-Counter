@@ -149,7 +149,7 @@ Want to explore the technical details behind TapCounter?
 
 A separate extended documentation file is available, covering the application's implementation, architecture, Java code, XML resources, animations, and development process.
 
-📚 Read the Extended Documentation
+📚 [Read the Extended Documentation](docs/EXTENDED_DOCUMENTATION.md)
 
 ---
 
