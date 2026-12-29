@@ -168,7 +168,7 @@ Follow these steps to run the application on your computer.
 1. Clone the repository:
 
    ```bash
-   git clone [YOUR_GITHUB_REPOSITORY_URL]
+   https://github.com/Kavmada/Tap-Counter.git
    ```
 
 2. Open Android Studio.

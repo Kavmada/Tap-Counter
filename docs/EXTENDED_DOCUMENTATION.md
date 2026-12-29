@@ -399,7 +399,7 @@ These are proposed enhancements and are not currently implemented.
 ### Clone the Repository
 
 ```bash
-git clone [YOUR_GITHUB_REPOSITORY_URL]
+https://github.com/Kavmada/Tap-Counter.git
 ```
 
 ### Open and Run
